@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block title %}Task: {{ task.name }}{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="card shadow-sm border-0">
+    <div class="card-body">
+      <h1 class="card-title h3 mb-4 text-primary">{{ task.name }}</h1>
+      
+      <p class="mb-2">
+        <strong>Category:</strong> 
+        <span class="badge bg-secondary">{{ task.category }}</span>
+      </p>
+      
+      <p>
+        <strong>Description:</strong><br>
+        {{ task.description }}
+      </p>
+    </div>
+  </div>
+</div>
+{% endblock %}
