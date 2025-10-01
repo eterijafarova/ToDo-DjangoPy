@@ -7,4 +7,5 @@ urlpatterns = [
 
 
     path('<int:task_id>', views.detail, name='detail'),
+    path('<int:task_id>/completed', views.toggle_completed, name='toggle_completed'),
 ]
