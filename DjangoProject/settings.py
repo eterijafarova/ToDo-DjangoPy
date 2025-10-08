@@ -37,7 +37,11 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'todo.apps.TodoConfig'
+    'todo.apps.TodoConfig',
+    'api.apps.ApiConfig',
+    'tastypie',
+
+
 ]
 
 MIDDLEWARE = [
@@ -119,6 +123,9 @@ TIME_ZONE = 'UTC'
 USE_I18N = True
 
 USE_TZ = True
+
+APPEND_SLASH = True
+
 
 
 # Static files (CSS, JavaScript, Images)
